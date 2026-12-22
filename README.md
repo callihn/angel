@@ -5,12 +5,15 @@
 
 ## Before anything else, please read this
 
-This is **very outdated** software, writen two decades ago to scratch an itch.
-It's not supported and should be considered orphaned. I decided to make it
-available on github for archaeological purposes, and for the few people who are
-still using it. There are no plans to provide any fixes or create new versions.
-Twenty plus years is a long time in this industry and I'd be surprised if it
-works out of the box at all.
+This is **very old** software, written two decades ago to scratch an itch.
+It's not supported and should be considered orphaned, and there are no plans
+to provide any fixes or create new versions. Modern monitoring tools exist
+now, and this is not a full-fledged modern monitoring system.
+
+That said, it still works. Version 0.7.3, with Matt Callihan's changes, has
+been verified running: it checks hosts and services by ping and ports and
+puts up a simple status page so users can easily see what's up and what's
+down. It's a very basic monitor, but it's great for that one job.
 
 ## Introduction
 
