@@ -262,3 +262,9 @@ My special thanks and credits to:
   (and for the "Angel" name too. :))
 
 * Graham Barr for `IO::Socket`. It's much better than the regular socket module.
+
+---
+
+© 2026 Matthew L. A. Callihan — Matt's Freedom Apps. All rights reserved for the Angel artwork and Matt's changes; the Angel program remains under its GPL license (Marco Paganini original).
+
+Tux by Larry Ewing (lewing@isc.tamu.edu), created with The GIMP.
