@@ -1,4 +1,4 @@
-<p align="center"><a href="https://mattsfreedomapps.com/linux/angel/"><img src="https://mattsfreedomapps.com/assets/angel-icon.png" alt="Angel" width="180"></a></p>
+<p align="center"><a href="https://mattsfreedomapps.com/linux/angel/"><img src="https://mattsfreedomapps.com/assets/angel-icon-v2.png" alt="Angel" width="180"></a></p>
 
 <p align="center"><a href="https://mattsfreedomapps.com/linux/angel/"><img src="https://mattsfreedomapps.com/assets/download-button.png" alt="Download Angel free at MattsFreedomApps.com" width="320"></a></p>
 
